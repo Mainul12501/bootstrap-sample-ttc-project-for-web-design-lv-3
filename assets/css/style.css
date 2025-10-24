@@ -1,0 +1,14 @@
+.member .card{
+border:1px solid black;
+border-radius: 10px;
+}
+
+.member .card button{
+    background-color: black;
+    color:white;
+    border-radius: 10px;
+}
+.member .card button:hover{
+    background-color: white;
+    color:black;
+}
